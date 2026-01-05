@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\customerwithamountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\customerwithamountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\interface\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:interface\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:interface\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\response\\registeruserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:response\\registeruserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\newuserregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\newuserregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\responseotp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\responseotp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\forgotpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\forgotpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\requestotpmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\requestotpmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\response\\forgotpasswordresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:response\\forgotpasswordresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\resetpasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\resetpasswordmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\verifyotpmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\verifyotpmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\data\\bazardbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:data\\bazardbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\response\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:response\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|c:\\users\\sir\\source\\repos\\bazar\\backend_api\\bazarapi\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE8F6715-7003-460B-B5DE-DC47655FEF0B}|BazarAPI.csproj|solutionrelative:model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ForgotPasswordRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\ForgotPasswordRequest.cs",
+              "RelativeDocumentMoniker": "Model\\ForgotPasswordRequest.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\ForgotPasswordRequest.cs",
+              "RelativeToolTip": "Model\\ForgotPasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:51:57.135Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Repository\\UserRepository.cs",
+              "ViewState": "AgIAAB8AAACAZmZmZmYhwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T10:19:05.958Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Interface\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Interface\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Interface\\IUserRepository.cs",
+              "RelativeToolTip": "Interface\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T10:16:48.162Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:13:10.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarApi\\Repository\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\AdminRepository.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarApi\\Repository\\AdminRepository.cs",
+              "RelativeToolTip": "Repository\\AdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:08:46.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerWithAmountDto.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\CustomerWithAmountDto.cs",
+              "RelativeDocumentMoniker": "Model\\CustomerWithAmountDto.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\CustomerWithAmountDto.cs",
+              "RelativeToolTip": "Model\\CustomerWithAmountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:06:04.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAE4AAABwAAAAAAA7wCMAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T10:23:43.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarApi\\Interface\\IAdminRepository.cs",
+              "RelativeDocumentMoniker": "Interface\\IAdminRepository.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarApi\\Interface\\IAdminRepository.cs",
+              "RelativeToolTip": "Interface\\IAdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:07:27.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADgvyAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:56:13.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T11:51:16.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterUserResponse.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Response\\RegisterUserResponse.cs",
+              "RelativeDocumentMoniker": "Response\\RegisterUserResponse.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Response\\RegisterUserResponse.cs",
+              "RelativeToolTip": "Response\\RegisterUserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T10:17:43.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NewUserRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\NewUserRegistration.cs",
+              "RelativeDocumentMoniker": "Model\\NewUserRegistration.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\NewUserRegistration.cs",
+              "RelativeToolTip": "Model\\NewUserRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T10:15:02.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResponseOTP.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\ResponseOTP.cs",
+              "RelativeDocumentMoniker": "Model\\ResponseOTP.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\ResponseOTP.cs",
+              "RelativeToolTip": "Model\\ResponseOTP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:51:09.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RequestOtpModel.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\RequestOtpModel.cs",
+              "RelativeDocumentMoniker": "Model\\RequestOtpModel.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\RequestOtpModel.cs",
+              "RelativeToolTip": "Model\\RequestOtpModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:37:04.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Model\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\LoginRequest.cs",
+              "RelativeToolTip": "Model\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:38:07.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ForgotPasswordResponse.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Response\\ForgotPasswordResponse.cs",
+              "RelativeDocumentMoniker": "Response\\ForgotPasswordResponse.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Response\\ForgotPasswordResponse.cs",
+              "RelativeToolTip": "Response\\ForgotPasswordResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:31:25.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ResetPasswordModel.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\ResetPasswordModel.cs",
+              "RelativeDocumentMoniker": "Model\\ResetPasswordModel.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\ResetPasswordModel.cs",
+              "RelativeToolTip": "Model\\ResetPasswordModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:35:36.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VerifyOtpModel.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\VerifyOtpModel.cs",
+              "RelativeDocumentMoniker": "Model\\VerifyOtpModel.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\VerifyOtpModel.cs",
+              "RelativeToolTip": "Model\\VerifyOtpModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:44:27.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BazarDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Data\\BazarDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\BazarDbContext.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Data\\BazarDbContext.cs",
+              "RelativeToolTip": "Data\\BazarDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:46:12.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Response\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Response\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Response\\LoginResponse.cs",
+              "RelativeToolTip": "Response\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:18:31.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Model\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\sir\\source\\repos\\Bazar\\Backend_API\\BazarAPI\\Model\\OrderItem.cs",
+              "RelativeToolTip": "Model\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:37:45.987Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
